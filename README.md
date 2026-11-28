@@ -1,4 +1,4 @@
-#IT servis
+# IT servis
 
 Demonstracijska Android aplikacija za rezervacijo servisnih
 terminov za računalnike, telefone in tiskalnike.
